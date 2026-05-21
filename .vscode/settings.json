@@ -1,0 +1,10 @@
+{
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "chat.promptFiles": true,
+  "chat.promptFilesLocations": {
+    "prompts": true
+  },
+  "files.associations": {
+    "*.prompt.md": "markdown"
+  }
+}

@@ -1,0 +1,22 @@
+# 실제 회의 데이터(민감정보) 절대 커밋 금지
+transcripts/*
+!transcripts/.gitkeep
+minutes/*
+!minutes/.gitkeep
+
+# Teams 원본 파일 형식
+*.vtt
+*.docx
+*.mp4
+*.m4a
+*.wav
+
+# 예시 파일은 예외 (익명화된 샘플)
+!examples/*.vtt
+!examples/*.md
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
